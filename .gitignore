@@ -1,1 +1,12 @@
 .vscode/
+
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
+.python-version
+
+.env
+.env.*
+*.local
